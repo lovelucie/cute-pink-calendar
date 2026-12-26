@@ -29,7 +29,6 @@ html, body {
   position: relative;
   width: 68%;
   aspect-ratio: 1 / 1;
-  container-type: inline-size;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -46,15 +45,15 @@ html, body {
 
 .date-overlay {
   position: absolute;
-  top: 56%;
+  top: 53%;
   left: 50%;
   transform: translate(-50%, -50%);
+  width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 2.8cqw;
-  width: 78%;
+  gap: 1.4vw;
   text-align: center;
   color: #9C726F;
   font-family: Georgia, serif;
@@ -63,17 +62,17 @@ html, body {
 }
 
 .date-text {
-  font-size: 11.2cqw;
+  font-size: 6.2vw;
   font-weight: 700;
   line-height: 1.05;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.01em;
   white-space: nowrap;
 }
 
 .day-text {
-  font-size: 6.4cqw;
+  font-size: 3.8vw;
   font-weight: 400;
-  line-height: 1.05;
+  line-height: 1.1;
   letter-spacing: 0.04em;
   white-space: nowrap;
 }
@@ -85,7 +84,7 @@ html, body {
       <img src="./calendar.png" alt="달력 위젯" class="calendar-img">
       <div class="date-overlay">
         <div class="date-text" id="dateText">2026.12.26</div>
-        <div class="day-text" id="dayText">WEDNESDAY</div>
+        <div class="day-text" id="dayText">SATURDAY</div>
       </div>
     </div>
   </div>
