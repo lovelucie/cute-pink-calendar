@@ -21,6 +21,7 @@ html, body {
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
+  gap: clamp(2px, 1vw, 6px);
   padding: 0;
   overflow: hidden;
 }
@@ -76,6 +77,16 @@ html, body {
   letter-spacing: 0.04em;
   white-space: nowrap;
 }
+
+/* 곰돌이 위젯의 .time-text 자리만큼 세로 높이를 맞춰주는 투명 스페이서 */
+.bottom-spacer {
+  font-family: Georgia, serif;
+  font-size: clamp(14px, 5vw, 23px);
+  line-height: 1.05;
+  margin-bottom: 2px;
+  visibility: hidden;
+  user-select: none;
+}
 </style>
 </head>
 <body>
@@ -87,6 +98,8 @@ html, body {
         <div class="day-text" id="dayText">SATURDAY</div>
       </div>
     </div>
+
+    <div class="bottom-spacer" aria-hidden="true">11:59 AM</div>
   </div>
 
   <script>
