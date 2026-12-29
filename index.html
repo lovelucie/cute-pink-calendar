@@ -6,7 +6,7 @@
 <title>Calendar Widget</title>
 
 <style>
-*, *::before, *::after {
+* {
   box-sizing: border-box;
 }
 
@@ -14,50 +14,40 @@ html, body {
   margin: 0;
   padding: 0;
   width: 100%;
-  height: auto;
   background: transparent;
-  overflow: hidden;
   font-family: Georgia, serif;
 }
 
 .widget {
   width: 100%;
-  height: auto;
-  margin: 0;
-  padding: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  overflow: visible;
+  gap: 0;
+  padding: 0;
+  overflow: hidden;
 }
 
-/* 달력 영역: 불필요한 정사각형 공간 축소 */
 .calendar-box {
   position: relative;
-  width: 45%;
+  width: 68%;
   aspect-ratio: 1 / 1;
-  flex-shrink: 0;
   display: flex;
   align-items: center;
   justify-content: center;
-  overflow: visible;
 }
 
-/* 이미지 확대: 원본의 투명 여백 보정 */
 .calendar-img {
   width: 100%;
   height: 100%;
   object-fit: contain;
   display: block;
-  transform: scale(1.5);
-  transform-origin: center center;
   user-select: none;
   -webkit-user-drag: none;
-  pointer-events: none;
 }
 
-/* 날짜 텍스트 */
+/* 날짜와 요일 */
 .date-overlay {
   position: absolute;
   top: 46%;
@@ -68,7 +58,7 @@ html, body {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 4px;
+  gap: clamp(2px, 1vw, 6px);
   text-align: center;
   color: #9C726F;
   font-family: Georgia, serif;
@@ -97,10 +87,11 @@ html, body {
 <body>
 
 <div class="widget">
+
   <div class="calendar-box">
 
     <img
-      src="./calendar.png"
+      src="./calendar.PNG"
       alt="달력 위젯"
       class="calendar-img"
     >
@@ -116,6 +107,7 @@ html, body {
     </div>
 
   </div>
+
 </div>
 
 <script>
